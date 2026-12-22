@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="financiamento">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Como Calcular Parcela de Financiamento (Fórmulas SAC e Price) | Financiamento Claro</title>
+  <meta name="description" content="Veja as fórmulas exatas da Tabela SAC e da Tabela Price para calcular parcelas de carro ou imóvel e evitar erros na conversão de taxas.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Como Calcular Parcela de Financiamento (Fórmulas SAC e Price)">
+  <meta property="og:description" content="Veja as fórmulas exatas da Tabela SAC e da Tabela Price para calcular parcelas de carro ou imóvel e evitar erros na conversão de taxas.">
+  <meta property="og:url" content="https://ferramentasonline.site/financiamento/como-calcular-parcela-de-financiamento/">
+  <link rel="canonical" href="https://ferramentasonline.site/financiamento/como-calcular-parcela-de-financiamento/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/financiamento/favicon.svg" type="image/svg+xml">
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/financiamento/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Como calcular parcela de financiamento", "description": "Veja as fórmulas exatas da Tabela SAC e da Tabela Price para calcular parcelas de carro ou imóvel e evitar erros na conversão de taxas.", "inLanguage": "pt-BR", "mainEntityOfPage": "https://ferramentasonline.site/financiamento/como-calcular-parcela-de-financiamento/", "author": {"@type": "Organization", "name": "Financiamento Claro"}, "publisher": {"@type": "Organization", "name": "Ferramentas Online"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso dividir a taxa anual por 12 para achar a taxa mensal?", "acceptedAnswer": {"@type": "Answer", "text": "Não é exato para juros compostos. A taxa mensal equivalente correta é (1 + taxa_anual)^(1/12) − 1. Por exemplo, 10% ao ano equivale a cerca de 0,7974% ao mês, e não 0,8333%."}}, {"@type": "Question", "name": "O que é CET no financiamento?", "acceptedAnswer": {"@type": "Answer", "text": "Custo Efetivo Total: a taxa que inclui juros, seguros obrigatórios (MIP/DFI), IOF e tarifas administrativas. É o número certo para comparar propostas de dois bancos."}}, {"@type": "Question", "name": "Dar uma entrada maior muda muito os juros?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cada real pago na entrada deixa de gerar juros compostos durante todo o prazo do contrato."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/financiamento/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="13" width="3.5" height="7" rx="1.2" fill="currentColor"/><rect x="10.25" y="9" width="3.5" height="11" rx="1.2" fill="currentColor"/><rect x="16.5" y="5" width="3.5" height="15" rx="1.2" fill="currentColor"/></svg></span><span>Financiamento Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="/financiamento/#calculadora">Simulador</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap article">
+  <nav class="crumb" aria-label="Caminho"><a href="/">Ferramentas</a><span>/</span><a href="/financiamento/">Financiamento Claro</a></nav>
+  <h1>Como calcular parcela de financiamento</h1>
+  <p class="lead">Na <strong>Tabela SAC</strong>, a 1ª parcela é <code>(Valor / Meses) + (Valor × taxa)</code>. Na <strong>Tabela Price</strong>, a parcela fixa usa a fórmula <code>P = PV × [i(1+i)^n] / [(1+i)^n − 1]</code>, sempre com a taxa e o prazo na mesma unidade (mensal).</p>
+  <div class="cta-box">
+    <a class="cta-btn" href="/financiamento/#calculadora">Abrir simulador SAC e Price</a>
+  </div>
+  
+<h2>Exemplo auditável de veículo: R$ 50.000 em 48 meses a 1,50% a.m.</h2>
+<div class="tscroll"><table>
+  <thead><tr><th>Sistema</th><th>1ª parcela</th><th>Última parcela</th><th>Juros totais</th><th>Total pago</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Price (mais comum em carros)</strong></td><td>R$ 1.468,75</td><td>R$ 1.468,75</td><td>R$ 20.500,00</td><td>R$ 70.500,00</td></tr>
+    <tr><td><strong>SAC</strong></td><td>R$ 1.791,67</td><td>R$ 1.057,29</td><td>R$ 18.375,00</td><td>R$ 68.375,00</td></tr>
+  </tbody>
+</table></div>
+<p><em>Nota: valores arredondados para centavos; no financiamento real de veículos entram também IOF e tarifas de cadastro (sempre compare pelo CET).</em></p>
+<p>Se quiser testar qualquer combinação de valor, taxa e prazo, use o <a href="/financiamento/#calculadora">simulador de financiamento</a>.</p>
+
+  <h2>Perguntas frequentes</h2>
+  <div class="faqs"><details class="faq"><summary>Posso dividir a taxa anual por 12 para achar a taxa mensal?</summary><p>Não é exato para juros compostos. A taxa mensal equivalente correta é (1 + taxa_anual)^(1/12) − 1. Por exemplo, 10% ao ano equivale a cerca de 0,7974% ao mês, e não 0,8333%.</p></details>
+<details class="faq"><summary>O que é CET no financiamento?</summary><p>Custo Efetivo Total: a taxa que inclui juros, seguros obrigatórios (MIP/DFI), IOF e tarifas administrativas. É o número certo para comparar propostas de dois bancos.</p></details>
+<details class="faq"><summary>Dar uma entrada maior muda muito os juros?</summary><p>Sim. Cada real pago na entrada deixa de gerar juros compostos durante todo o prazo do contrato.</p></details></div>
+  <section class="guides">
+    <h2>Outros guias de financiamento</h2>
+    <div class="glist"><a class="gcard" href="/financiamento/tabela-sac-ou-price-qual-e-melhor/"><h3>Tabela SAC ou Price: qual vale mais a pena?</h3><p>Entenda a diferença entre Tabela SAC e Tabela Price com cálculo real de R$ 200 mil em 240 meses a 0,80% a.m. e veja quando cada uma faz sentido.</p></a>
+<a class="gcard" href="/financiamento/amortizar-financiamento-reduzir-prazo-ou-parcela/"><h3>Amortizar financiamento: reduzir prazo ou parcela?</h3><p>Compare quanto você economiza ao abater o saldo devedor reduzindo o prazo vs. reduzindo a parcela, com exemplo de R$ 20 mil extras.</p></a>
+<a class="gcard" href="/financiamento/quanto-se-paga-de-juros-em-um-financiamento-imobiliario/"><h3>Quanto se paga de juros em um financiamento imobiliário?</h3><p>Veja quanto custa financiar R$ 200.000 em 120, 240 e 360 meses na Tabela SAC e na Price a 0,80% ao mês.</p></a></div>
+  </section>
+</main>
+
+<footer class="foot no-print"><div class="wrap">
+  <p>Financiamento Claro · Simulação matemática educativa.</p>
+  <p class="flinks">
+    <a href="/">Todas as ferramentas</a> ·
+    <a href="/juros/">Juro Claro</a> ·
+    <a href="/porcento/">Porcento</a>
+  </p>
+</div></footer>
+</body>
+</html>

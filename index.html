@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="financiamento">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Simulador de Financiamento SAC e Price + Amortização Extra | Financiamento Claro</title>
+  <meta name="description" content="Compare Tabela SAC e Tabela Price lado a lado e calcule quanto economiza em juros ao fazer amortização extra no financiamento de imóvel ou carro.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Simulador de Financiamento SAC e Price | Financiamento Claro">
+  <meta property="og:description" content="Compare parcelas, total de juros e economia na amortização extra entre SAC e Price. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/financiamento/">
+  <link rel="canonical" href="https://ferramentasonline.site/financiamento/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/financiamento/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/financiamento/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/financiamento/visual.js?v=2.0.0" defer></script>
+  <script src="/financiamento/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Financiamento Claro",
+    "url": "https://ferramentasonline.site/financiamento/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Simulador gratuito de financiamento SAC e Price com comparação de juros e cálculo de amortização extraordinária.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/financiamento/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="13" width="3.5" height="7" rx="1.2" fill="currentColor"/><rect x="10.25" y="9" width="3.5" height="11" rx="1.2" fill="currentColor"/><rect x="16.5" y="5" width="3.5" height="15" rx="1.2" fill="currentColor"/></svg></span><span>Financiamento Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Simulador de Financiamento SAC e Price</h1>
+    <p>Compare parcelas, juros totais e economia na amortização extra.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Simulador de financiamento SAC e Price">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="comparar" label="Modo de cálculo">
+        <option value="comparar">SAC × Price</option>
+        <option value="amortizar">Amortização extra</option>
+      </ct-segmented>
+    </div>
+
+    <div class="split">
+      <form class="form" onsubmit="return false;" novalidate>
+        <div id="panel-comparar">
+          <div class="row2">
+            <ct-field id="f-valor" label="Valor financiado (R$)" inputmode="decimal" autocomplete="off" placeholder="200000"></ct-field>
+            <ct-field id="f-taxa" label="Juros mensais (% a.m.)" inputmode="decimal" autocomplete="off" placeholder="0,80"></ct-field>
+          </div>
+          <div style="margin-top:16px">
+            <ct-field id="f-meses" label="Prazo (meses)" inputmode="numeric" autocomplete="off" placeholder="240" help="Ex.: 48 (4 anos), 60 (5 anos), 240 (20 anos), 360 (30 anos)."></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-amortizar" hidden>
+          <div class="row2">
+            <ct-field id="a-saldo" label="Saldo devedor atual (R$)" inputmode="decimal" autocomplete="off" placeholder="150000"></ct-field>
+            <ct-field id="a-taxa" label="Juros mensais (% a.m.)" inputmode="decimal" autocomplete="off" placeholder="0,80"></ct-field>
+          </div>
+          <div class="row2" style="margin-top:16px">
+            <ct-field id="a-meses" label="Parcelas restantes" inputmode="numeric" autocomplete="off" placeholder="180"></ct-field>
+            <ct-field id="a-extra" label="Amortização extra (R$)" inputmode="decimal" autocomplete="off" placeholder="20000"></ct-field>
+          </div>
+          <div style="margin-top:16px">
+            <ct-select id="a-sistema" label="Sistema do contrato" value="sac">
+              <option value="sac">Tabela SAC (parcelas decrescentes)</option>
+              <option value="price">Tabela Price (parcelas fixas)</option>
+            </ct-select>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </form>
+
+      <div class="out" data-peek aria-live="polite">
+        <div id="fig" class="fig" aria-hidden="true"></div>
+        <p class="ans-big" id="res-main">—</p>
+        <p class="ans-sub" id="res-sub">Preencha valor financiado, taxa mensal (% a.m.) e prazo em meses.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <p class="note">Simulação matemática pura (sem TR, IPCA, seguros MIP/DFI, IOF ou tarifas administrativas). Confira o CET oficial na proposta do banco.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides" id="guias">
+    <h2>Guias práticos de financiamento</h2>
+    <div class="glist">
+      <a class="gcard" href="/financiamento/tabela-sac-ou-price-qual-e-melhor/">
+        <h3>Tabela SAC ou Price: qual vale mais a pena?</h3>
+        <p>Veja com números exatos a diferença na 1ª parcela, na última parcela e no total de juros pagos.</p>
+      </a>
+      <a class="gcard" href="/financiamento/como-calcular-parcela-de-financiamento/">
+        <h3>Como calcular parcela de financiamento (fórmulas SAC e Price)</h3>
+        <p>Passo a passo auditável para carro ou imóvel e como converter taxa anual em mensal.</p>
+      </a>
+      <a class="gcard" href="/financiamento/amortizar-financiamento-reduzir-prazo-ou-parcela/">
+        <h3>Amortizar financiamento: reduzir prazo ou parcela?</h3>
+        <p>Compare a economia de juros nas duas opções com exemplo real de R$ 20.000 extras.</p>
+      </a>
+      <a class="gcard" href="/financiamento/quanto-se-paga-de-juros-em-um-financiamento-imobiliario/">
+        <h3>Quanto se paga de juros em um financiamento imobiliário?</h3>
+        <p>Simulações de 120, 240 e 360 meses mostrando o impacto do prazo no custo final.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot no-print"><div class="wrap">
+  <p>Financiamento Claro · Cálculo 100% local no navegador (nenhum dado enviado).</p>
+  <p class="flinks">
+    <a href="/">Todas as ferramentas</a> ·
+    <a href="/juros/">Juro Claro</a> ·
+    <a href="/porcento/">Porcento</a>
+  </p>
+</div></footer>
+</body>
+</html>

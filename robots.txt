@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferramentasonline.site/financiamento/sitemap.xml
