@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Simulador de Financiamento SAC e Price + Amortização Extra | Financiamento Claro</title>
-  <meta name="description" content="Compare Tabela SAC e Tabela Price lado a lado e calcule quanto economiza em juros ao fazer amortização extra no financiamento de imóvel ou carro.">
+  <title>Simulador de financiamento: SAC, Price e amortização</title>
+  <meta name="description" content="Compare SAC e Price e simule amortização extra para reduzir prazo ou parcela. Veja parcelas e juros estimados no navegador.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Simulador de Financiamento SAC e Price | Financiamento Claro">
-  <meta property="og:description" content="Compare parcelas, total de juros e economia na amortização extra entre SAC e Price. Grátis e sem cadastro.">
+  <meta property="og:title" content="Simulador de financiamento: SAC, Price e amortização">
+  <meta property="og:description" content="Compare SAC e Price e simule amortização extra para reduzir prazo ou parcela. Veja parcelas e juros estimados no navegador.">
   <meta property="og:url" content="https://ferramentasonline.site/financiamento/">
   <link rel="canonical" href="https://ferramentasonline.site/financiamento/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/financiamento/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/financiamento/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/financiamento/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Simulador de Financiamento SAC e Price + Amortização Extra — ferramenta online gratuita em ferramentasonline.site/financiamento/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/financiamento/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O simulador considera o CET completo do banco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A simulação usa valor, taxa mensal e prazo; não inclui TR, IPCA, seguros MIP/DFI, IOF nem tarifas administrativas. Compare propostas pelo CET informado pela instituição."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre SAC e Price nas parcelas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No SAC, a amortização do principal é constante e a parcela tende a diminuir; na Price, a parcela calculada fica fixa nas hipóteses do simulador. Compare os valores sob a mesma taxa e prazo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Amortizar um valor extra reduz o prazo ou o valor das parcelas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A tela de amortização estima os dois cenários — reduzir prazo ou parcela — para o sistema selecionado. O contrato real pode divergir por indexadores, seguros e regras do banco."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -135,6 +167,14 @@
         <h3>Quanto se paga de juros em um financiamento imobiliário?</h3>
         <p>Simulações de 120, 240 e 360 meses mostrando o impacto do prazo no custo final.</p>
       </a>
+    </div>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>O simulador considera o CET completo do banco?</summary><p>Não. A simulação usa valor, taxa mensal e prazo; não inclui TR, IPCA, seguros MIP/DFI, IOF nem tarifas administrativas. Compare propostas pelo CET informado pela instituição.</p></details>
+      <details><summary>Qual é a diferença entre SAC e Price nas parcelas?</summary><p>No SAC, a amortização do principal é constante e a parcela tende a diminuir; na Price, a parcela calculada fica fixa nas hipóteses do simulador. Compare os valores sob a mesma taxa e prazo.</p></details>
+      <details><summary>Amortizar um valor extra reduz o prazo ou o valor das parcelas?</summary><p>A tela de amortização estima os dois cenários — reduzir prazo ou parcela — para o sistema selecionado. O contrato real pode divergir por indexadores, seguros e regras do banco.</p></details>
     </div>
   </section>
 </main>
